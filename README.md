@@ -1,134 +1,84 @@
-Bumble Data Analysis Project 🐝📊
+# Bumble Dataset Analysis with Python
 
+An exploratory data analysis of an anonymised Bumble dataset examining how zodiac sign, gender and relationship status are associated with user-engagement measures.
 
-OVERVIEW
+## Project objectives
 
-This project performs an exploratory data analysis (EDA) on a Bumble dating app dataset using Python.
-The goal is to understand how zodiac signs, gender, and relationship status are associated with user engagement metrics.
-The analysis is implemented in a Jupyter Notebook and follows a clear, step-by-step data analytics workflow.
+- Compare engagement across zodiac signs
+- Examine differences by gender
+- Compare available and married user groups
+- Identify unusual categories and possible data-quality issues
+- Translate grouped patterns into clear analytical observations
 
+## Dataset
 
+The repository includes `bumble.csv`, an aggregated dataset containing fields such as:
 
-PROJECT OBJECTIVES
+- `sign_clean` — standardised zodiac sign
+- `gender` — user gender
+- `status` — relationship status
+- Aggregated numerical engagement measures
 
-Analyze engagement patterns across zodiac signs
+The data is anonymised and used for educational analysis.
 
-Compare engagement levels by gender
+## Analytical workflow
 
-Examine differences based on relationship status
+1. Load and inspect the dataset
+2. Standardise zodiac-sign values
+3. Review missing and unknown categories
+4. Aggregate engagement by zodiac sign
+5. Compare engagement by gender and relationship status
+6. Visualise category-level patterns
+7. Identify limitations and potential data-quality bias
 
-Identify trends and anomalies in the dataset
+## Key observations
 
+- Engagement varies across zodiac-sign groups.
+- Female users show slightly higher average engagement in the available data.
+- Users marked as available generally show higher engagement than married users.
+- The `Unknown` zodiac category has unusually high values and should be interpreted cautiously because it may reflect data-quality or grouping bias.
 
+These are descriptive associations and should not be interpreted as causal relationships.
 
-DATASET INFORMATION
+## Tools
 
-The dataset (bumble.csv) contains aggregated Bumble user data with the following key fields:
+- Python
+- pandas and NumPy
+- Matplotlib and Seaborn
+- Jupyter Notebook
 
-sign_clean – Cleaned zodiac sign values
+## Repository contents
 
-gender – User gender (Male / Female)
+```text
+Bumble-Dataset-Analysis-Python/
+├── Bumble_Dataset.ipynb
+├── bumble.csv
+└── README.md
+```
 
-status – Relationship status (Available / Married)
+## Run locally
 
-Engagement-related numerical values (averages per group)
+```bash
+git clone https://github.com/chandra56ashu/Bumble-Dataset-Analysis-Python.git
+cd Bumble-Dataset-Analysis-Python
+pip install pandas numpy matplotlib seaborn jupyter
+jupyter notebook
+```
 
+## Limitations
 
+- The dataset is aggregated rather than individual user-level data.
+- No time-based or cohort analysis is included.
+- Results indicate patterns in the supplied data, not causal effects.
+- Some category-level results may be influenced by small groups or unknown values.
 
-Note: The dataset is anonymized and used strictly for educational and analytical purposes.
+## Possible extensions
 
-TOOLS AND LIBRARIES USED
+- Add statistical hypothesis tests
+- Analyse age or location if those variables become available
+- Build an interactive dashboard
+- Add time-series or cohort analysis
 
-Python
-
-Pandas – Data manipulation and aggregation
-
-NumPy – Numerical operations
-
-Matplotlib & Seaborn – Data visualization
-
-Jupyter Notebook
-
-
-
-ANALYSIS WORKFLOW
-
-Data Loading
-
-Import dataset
-
-Inspect structure and columns
-
-Data Cleaning
-
-Standardize zodiac sign values
-
-Handle missing or unknown categories
-
-Exploratory Data Analysis
-
-Group-wise aggregation by zodiac sign
-
-Gender-based comparisons
-
-Relationship status comparisons
-
-VISUALIZATION :
-
-Comparative plots
-
-Pattern identification across categories
-
-Insights Generation
-
-Identify high and low engagement groups
-
-Interpret observable behavioral patterns
-
-KEY FINDINGS
-
-Engagement levels vary noticeably across zodiac signs
-
-Female users show slightly higher average engagement compared to male users
-
-Users marked as available generally have higher engagement than married users
-
-The “Unknown” zodiac category shows unusually high values, indicating potential data quality bias
-
-PROJECT STRUCTURE
-
-Bumble-Data-Analysis
-
-│── Bumble_Dataset.ipynb
-│── bumble.csv
-│── README.md
-
-
-LIMITATIONS
-
-The dataset is aggregated, not individual user-level data
-
-No time-based (temporal) analysis is included
-
-Results indicate associations, not causal relationships
-
-Future Scope
-
-Perform statistical hypothesis testing
-
-Add time-series or cohort analysis
-
-Build an interactive dashboard (Streamlit or Tableau)
-
-Include additional features such as age or location (if available)
-
-
-
-AUTHOR
+## Author
 
 Ashutosh Chandra
-
-
-License
-
-This project is intended for academic and learning purposes only.
